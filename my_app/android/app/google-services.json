@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "352691744728",
+    "project_id": "flutter-mini-ecom",
+    "storage_bucket": "flutter-mini-ecom.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:352691744728:android:55ceb1c2f8498432828cad",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJWx3rwGg8QGas3u5Nzh4t8Xz-XcKZUA8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
